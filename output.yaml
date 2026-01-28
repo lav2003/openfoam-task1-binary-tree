@@ -1,0 +1,11 @@
+left:
+  left:
+    value: 3
+  right:
+    value: 7
+  value: 5
+right:
+  right:
+    value: 18
+  value: 15
+value: 10
